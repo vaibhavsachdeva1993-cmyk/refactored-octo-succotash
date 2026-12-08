@@ -76,9 +76,9 @@ Guten Tag Herr Sachdeva,
 
 - [x] nochmals vielen Dank für Ihre Bewerbung, Ihr Interesse an der ausgeschriebenen Position sowie die Zeit und Mühe, die Sie in Ihre Bewerbung investiert haben.
 
-- [] Inzwischen konnte die Position erfolgreich besetzt werden, sodass wir Ihnen leider keine positive Rückmeldung zu Ihrer Bewerbung geben können.
+- [ ] Inzwischen konnte die Position erfolgreich besetzt werden, sodass wir Ihnen leider keine positive Rückmeldung zu Ihrer Bewerbung geben können.
 
-- [] Für Ihren weiteren beruflichen Werdegang wünschen wir Ihnen viel Erfolg, spannende Perspektiven und persönlich alles Gute für die Zukunft.
+- [ ] Für Ihren weiteren beruflichen Werdegang wünschen wir Ihnen viel Erfolg, spannende Perspektiven und persönlich alles Gute für die Zukunft.
 
  
 
